@@ -11,7 +11,7 @@ My dataset has 300 frames, each with 208 voltage readings. 60 frames are intact,
 
 ## Q-A3
 
-c:\Users\ravin\OneDrive\Desktop\EEA week2\figures\fig1.png
+![Figure 1: Intact and defect voltage patterns](figures/fig1.png)
 
 I picked the first crack-like frame (index 2, defect distance 0.797 from the centre) and the first moisture-like frame (index 0, defect distance 0.717) with defect distance above 0.6. The top panel shows `v0`, the intact-frame voltage pattern. It repeats regularly, ranging from about 0.012 to about 0.096, with sharp peaks every 13 readings or so.
 
@@ -19,7 +19,7 @@ In the bottom panel, the crack-like frame is mostly positive and reaches its lar
 
 ## Q-B2
 
-c:\Users\ravin\OneDrive\Desktop\EEA week2\figures\fig2.png
+![Figure 2: Defect signal strength versus distance](figures/fig2.png)
 
 Peak |dv_clean| grows with distance from the centre. The median peak is 0.00384 for damaged frames with distance < 0.3 (45 frames) and 0.05277 for distance > 0.7 (57 frames). The ratio is 0.05277 / 0.00384 = **13.74**.
 
@@ -29,7 +29,7 @@ The lecture's example gave about 20× (0.039 at the edge against 0.002 at the ce
 
 ## Q-C1
 
-c:\Users\ravin\OneDrive\Desktop\EEA week2\figures\fig3.png
+![Figure 3: Ridge regression errors using raw dv](figures/fig3.png)
 
 With the raw noisy readings `dv` as features, the test RMS error at λ = 1e-10 is 1.1463, about twice the centre-guess baseline of 0.5574. The training error there is about 2e-6. The best test error is 0.5446 at λ = 0.1 (training error 0.5342), which beats the baseline by only 0.0128 (about 2%). At λ = 100 the model is essentially the same as guessing the centre (train 0.5557, test 0.5573). So with raw `dv`, ridge regression barely beats simply guessing the centre.
 
@@ -37,7 +37,7 @@ Figure 1 shows why. A crack-like and a moisture-like defect produce voltage chan
 
 ## Q-C2
 
-c:\Users\ravin\OneDrive\Desktop\EEA week2\figures\fig3.png
+![Figure 4: Ridge regression errors using absolute dv](figures/fig4.png)
 
 | Lambda | Train RMS error | Test RMS error |
 |---|---:|---:|
